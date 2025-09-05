@@ -1,4 +1,4 @@
-# Sharpe-Ratio-Maximization-using-Stock-Data
+# Optimal Portfolio Design via Sharpe Ratio Maximization
 This project focuses on portfolio optimization using the Sharpe Ratio, a widely used metric for risk-adjusted returns. By leveraging historical stock price data, we compute returns, risks, and optimize portfolio weights to maximize the Sharpe Ratio.
 
 **Technologies Used**
